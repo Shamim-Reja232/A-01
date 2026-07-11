@@ -1,0 +1,221 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.logo img{
+    width: 40px;
+    height: 40px;
+}
+
+.logo-text h3{
+    margin: 0;
+    line-height: 1.1;
+}
+
+.menu{
+    display: flex;
+    gap:20px;
+    list-style: none;
+}
+
+.menu a{
+    text-decoration: none;
+}
+button{
+    background-color: blue;
+    color: #ffffff;
+    padding: 4px;
+    border-radius: 7px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+header{
+    background-image: url("../images/banner.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+header div{
+    color: white;
+    max-width: 800px;
+}
+
+header h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+header p{
+    font-size: 20px;
+    margin-bottom: 40px;
+}
+
+header button{
+    margin-top: 200px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    cursor: pointer;
+}
+.speakers{
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.speakers h2{
+    font-size: 40px;
+    margin-bottom: 40px;
+    
+}
+
+.speaker-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.card{
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.card img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+.card h3{
+    padding: 10px 15px 0;
+}
+
+.card p{
+    padding: 0 15px 15px;
+    color: gray;
+}
+footer{
+    background: #0f172a;
+    color: white;
+    text-align:right;
+    padding: 25px;
+}
+.pricing{
+    background: #1f1f1f;
+    padding: 80px 50px;
+    text-align: center;
+}
+
+.pricing h2{
+    color: white;
+    font-size: 40px;
+}
+
+.pricing p{
+    color: #bdbdbd;
+    margin-bottom: 40px;
+}
+
+.pricing-container{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.price-card{
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.price-card h1{
+    margin: 15px 0;
+}
+
+.price-card ul{
+    padding-left: 20px;
+}
+
+.price-card li{
+    margin: 10px 0;
+}
+
+.price-card button{
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: blue;
+    color: white;
+}
+
+.featured{
+    background: #0f172a;
+    color: white;
+}
+
+.featured button{
+    background: #2563eb;
+    color: white;
+}
+.schedule{
+    padding: 80px 50px;
+    text-align: center;
+    background: #f8fafc;
+}
+
+.schedule h2{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.schedule p{
+    color: #555;
+}
+
+.schedule-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.day-card{
+    background: white;
+    width: 300px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.day-card h3{
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.day-card h4{
+    margin-bottom: 15px;
+}

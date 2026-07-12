@@ -1,3 +1,7 @@
+.card *{
+    margin-top: 0;
+    margin-bottom: 0;
+}
 nav{
     display: flex;
     justify-content: space-between;
@@ -87,7 +91,7 @@ header button{
 .speaker-container{
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
+    gap: 15px;
 }
 
 .card{
@@ -105,18 +109,12 @@ header button{
 }
 
 .card h3{
-    padding: 10px 15px 0;
+    padding: 5px;
 }
 
 .card p{
-    padding: 0 15px 15px;
+    padding: 2px;
     color: gray;
-}
-footer{
-    background: #0f172a;
-    color: white;
-    text-align:right;
-    padding: 25px;
 }
 .pricing{
     background: #1f1f1f;
@@ -218,4 +216,49 @@ footer{
 
 .day-card h4{
     margin-bottom: 15px;
+}
+footer{
+    background: #0f172a;
+    padding: 30px 50px;
+    color: white;
+}
+
+.footer-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo img{
+    width: 40px;
+    height: 40px;
+}
+
+.social-icons{
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a{
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+}
+
+footer hr{
+    margin: 20px 0;
+    border: none;
+    height: 1px;
+    background: #334155;
+}
+
+.copyright{
+    text-align: center;
+    margin: 0;
 }
